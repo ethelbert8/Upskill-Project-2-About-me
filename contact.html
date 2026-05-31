@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Page title</title>
+</head>
+<body>
+    
+  <header>
+       <nav>
+         <ul>
+       <li><a href="index.html">Home</a></li>
+         </ul>
+      </nav>
+   </header>
+   
+   
+   <main>
+     <div class="container">
+    <Section>
+      <h2> Registration Form</h2>
+      <form method="post" action="#" >
+          <!-- name -->
+       <label for="name"> Name</label></br>
+       <input type="text" id="name" name="name"
+placeholder="Enter the full name" required>
+        <br><br>
+        
+        <label for="email">Email</label><br>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required><br><br>
+        
+        <label for="email">Password</label><br>
+        <input type="password" id="password" name="password" placeholder="create your password" required><br><br>
+        
+         <!-- Gender (Radio Buttons) -->
+        <p>Gender</p>
+        <label>
+         <input type="radio" name="gender" value="male"> Male
+        </label>
+          
+          <label>
+         <input type="radio" name="gender" value="female"> Female
+        </label>
+        
+        <label>
+         <input type="radio" name="gender" value="other"> Other
+        </label> <br><br>
+        
+      <!-- Hobbies (Checkboxes) -->
+      <p>Hobbies</p>
+      <label>
+        <input type="checkbox" name="hobbies" value="reading">Reading
+       </lable><br>
+        
+        <label>
+        <input type="checkbox" name="hobbies" value="Chess">playing chess
+        </lable><br>
+        
+         <label>
+        <input type="checkbox" name="hobbies" value="Workout">Workout
+        </lable><br>
+        
+         <label>
+        <input type="checkbox" name="hobbies" value="Music">Listening to music
+        </lable><br>
+        
+         <label>
+        <input type="checkbox" name="hobbies" value="Youtube">Making youtube videos<br>
+      </label><br><br>
+      
+      <!-- Dropdown (Select) -->
+        <label for="country">Country</label><br>
+   <select id="country" name="country" required>
+     <option value="nigeria">Nigeria</option>
+     <option value="ghana">Ghana</option>
+     <option value="morrocco">Morrocco</option>
+     <option value="brazil">Brazil</option>
+     <option value="kenya">Kenya</option>
+        </select><br><br>
+        
+      <label for="message">Messages</label><br>
+      <textarea id="message" name="message" rows="5" cols="30" placerholder="Write your message here... "></textarea><br><br>
+      
+      <!-- submit button -->
+      <button type="submit">Submit </button>
+      
+      </form>
+    </Section>
+   </main>
+   </div>
+</body>
+</html>
